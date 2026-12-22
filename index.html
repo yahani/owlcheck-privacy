@@ -40,7 +40,7 @@
   </div>
 </header>
 <main>
-  <p class="muted">Effective 20 November 2026</p>
+  <p class="muted">Effective 22 December 2026</p>
   <p>OwlCheck tests the hardware of the phone it runs on and makes a report you can share. It has no accounts and no server of its own. This policy explains what the app does with information, in plain words.</p>
 
   <h2>What stays on your phone</h2>
@@ -50,6 +50,7 @@
     <li><strong>Microphone.</strong> The microphone test records 3 seconds of sound, plays it back once, and then discards it. It is never saved or sent.</li>
     <li><strong>Location.</strong> The GPS test uses your location only to count satellites while the test is on screen. Your location is not saved or sent anywhere.</li>
     <li><strong>Other sensors and radios.</strong> Sensor readings, battery information, and whether Wi-Fi and Bluetooth are on are read only during the tests. The app doesn't scan for or connect to networks or devices.</li>
+    <li><strong>Price check.</strong> The asking price and the answers you type in the price check are saved with the report on your phone. They are never sent to us, and appear on a shared report only if you switch on "Add this to the report". To pick the right price list, the app reads the country of your SIM card or mobile network (or, without one, your phone's language setting). This is not your location, and it stays on your phone.</li>
   </ul>
   <p>OwlCheck never reads your contacts, messages, photos, files, phone number, IMEI, accounts or call history.</p>
 
@@ -60,13 +61,13 @@
     <tr><td>Camera</td><td>Live picture in the camera test</td></tr>
     <tr><td>Microphone</td><td>3-second recording in the microphone test</td></tr>
     <tr><td>Location</td><td>Counting GPS satellites in the GPS test</td></tr>
-    <tr><td>Internet</td><td>Showing ads</td></tr>
+    <tr><td>Internet</td><td>Showing ads; downloading the price list</td></tr>
     <tr><td>Network state</td><td>Showing ads; showing whether Wi-Fi is connected in the Wi-Fi test</td></tr>
     <tr><td>Vibration, audio settings, Wi-Fi state</td><td>Vibration, speaker and Wi-Fi tests (no prompt)</td></tr>
   </table>
 
   <h2>Sharing a report</h2>
-  <p>A report leaves your phone only when you tap <strong>Share image</strong> or <strong>Share PDF</strong> and choose an app (for example WhatsApp or Gmail). It then goes where you send it. Reports contain the phone's model and test results, and no personal information.</p>
+  <p>A report leaves your phone only when you tap <strong>Share image</strong> or <strong>Share PDF</strong> and choose an app (for example WhatsApp or Gmail). It then goes where you send it. Reports contain the phone's model and test results (and the price check, if you chose to add it), and no personal information.</p>
 
   <h2>Ads</h2>
   <p>OwlCheck is free and shows ads from <strong>Google AdMob</strong>: a banner on the home and history screens, at most one full-screen ad after a full check, and an optional video ad to unlock the PDF report (the image report is always free). No ads are shown before your first full check is finished.</p>
@@ -78,7 +79,10 @@
     <li>basic <strong>device information</strong> (model, operating system, language).</li>
   </ul>
   <p>Google's use of this information is described at <a href="https://policies.google.com/technologies/partner-sites">policies.google.com/technologies/partner-sites</a>. You can reset or delete your advertising ID, and opt out of personalised ads, in your phone's Settings under Google → Ads (or Privacy → Ads).</p>
-  <p>Apart from what the ads SDK collects and crash reports (below), no information leaves your phone.</p>
+  <p>Apart from what the ads SDK collects, crash reports and the price list download (below), no information leaves your phone.</p>
+
+  <h2>Price list</h2>
+  <p>To show typical asking prices for some phone models, OwlCheck downloads a price list from yahani.github.io (hosted on GitHub Pages) at most once a day, and keeps the last copy for offline use. The download sends nothing about you, your phone or your reports: everyone gets the same file. As with any website, GitHub's servers see your IP address when the file is downloaded (<a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement">GitHub's privacy statement</a>). The price check works without it.</p>
 
   <h2>Crash reports</h2>
   <p>If OwlCheck crashes, it sends a crash report to <strong>Google Firebase Crashlytics</strong> so the problem can be fixed. A crash report contains technical details only: the error and where in the app it happened, the phone model, Android version, app version, free memory and storage at the time, and a random installation ID that isn't linked to you. It never contains your test results, reports, recordings, pictures or location. Google's terms for Firebase: <a href="https://firebase.google.com/support/privacy">firebase.google.com/support/privacy</a></p>
